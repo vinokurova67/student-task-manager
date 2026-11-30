@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Student task manager
+.venv/
+*.py[cod]
+*.sqlite3
+backend/media/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
