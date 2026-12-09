@@ -181,7 +181,7 @@ study-tasks/
     architecture.md
     testing.md
     demo.md
-    diagrams/            SVG и исходник BPMN
+    diagrams/            редактируемые диаграммы draw.io
 ```
 
 ## Документация
@@ -193,3 +193,5 @@ study-tasks/
 - [Архитектура](docs/architecture.md) и [API](docs/api.md)
 - [Матрица трассируемости](docs/traceability.md)
 - [Распределение частей проекта](docs/team.md)
+
+Диаграммы находятся в [docs/diagrams](docs/diagrams). Каждый `.drawio` содержит одну соответствующую схему. Для редактирования скачайте файл и откройте его в [draw.io](https://app.diagrams.net/) через «Файл → Открыть из → Устройство»

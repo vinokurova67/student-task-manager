@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false" pages="1"><diagram id="mind-map" name="Ментальная карта">
+    <mxGraphModel dx="1349" dy="958" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1360" pageHeight="850" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mind-map-1" parent="1" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="120" width="340" x="510" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-8" parent="mind-map-1" style="rounded=1;arcSize=8;fillColor=#e4f2e8;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="120" width="340" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-23" parent="mind-map-1" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=22.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Учебные задачи&#10;студенческой группы" vertex="1">
+          <mxGeometry height="60.500000000000014" width="267.16" x="36.41999999999996" y="30.52000000000004" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-2" parent="1" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="150" width="350" x="30" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-9" parent="mind-map-2" style="rounded=1;arcSize=8;fillColor=#fbfcfa;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="150" width="350" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-24" parent="mind-map-2" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=16.0;fontColor=#264437;fontStyle=1;resizable=1;" value="Пользователи и роли" vertex="1">
+          <mxGeometry height="21.6" width="196.48" x="18" y="14.960000000000008" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-25" parent="mind-map-2" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Студент: решение и доработка&#10;Преподаватель: задания и проверка&#10;Администратор: справочники" vertex="1">
+          <mxGeometry height="58.099999999999994" width="294.44" x="18" y="50.84" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-3" parent="1" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="150" width="350" x="30" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-10" parent="mind-map-3" style="rounded=1;arcSize=8;fillColor=#fbfcfa;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="150" width="350" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-26" parent="mind-map-3" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=16.0;fontColor=#264437;fontStyle=1;resizable=1;" value="Функции" vertex="1">
+          <mxGeometry height="21.6" width="77.44" x="18" y="14.95999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-27" parent="mind-map-3" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Вход, задания, фильтры&#10;Отправка текста и файла&#10;Проверка и история замечаний" vertex="1">
+          <mxGeometry height="58.10000000000005" width="251.04" x="18" y="50.839999999999975" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-4" parent="1" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="160" width="350" x="30" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-11" parent="mind-map-4" style="rounded=1;arcSize=8;fillColor=#fbfcfa;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="160" width="350" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-28" parent="mind-map-4" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=16.0;fontColor=#264437;fontStyle=1;resizable=1;" value="Сущности и данные" vertex="1">
+          <mxGeometry height="21.6" width="176.64" x="18" y="14.960000000000036" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-29" parent="mind-map-4" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Группа, пользователь, дисциплина&#10;Задание, работа, проверка&#10;Сроки, версии, состояния" vertex="1">
+          <mxGeometry height="58.10000000000005" width="285.76" x="18" y="50.84000000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-5" parent="1" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="150" width="350" x="980" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-12" parent="mind-map-5" style="rounded=1;arcSize=8;fillColor=#fbfcfa;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="150" width="350" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-30" parent="mind-map-5" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=16.0;fontColor=#264437;fontStyle=1;resizable=1;" value="Бизнес-процессы" vertex="1">
+          <mxGeometry height="21.6" width="156.8" x="18" y="14.960000000000008" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-31" parent="mind-map-5" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Публикация задания&#10;Сдача и проверка работы&#10;Возврат и повторная сдача" vertex="1">
+          <mxGeometry height="58.099999999999994" width="225" x="18" y="50.84" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-6" parent="1" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="150" width="350" x="980" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-13" parent="mind-map-6" style="rounded=1;arcSize=8;fillColor=#fbfcfa;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="150" width="350" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-32" parent="mind-map-6" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=16.0;fontColor=#264437;fontStyle=1;resizable=1;" value="Источники и внешние системы" vertex="1">
+          <mxGeometry height="21.6" width="275.84" x="18" y="14.95999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-33" parent="mind-map-6" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Ввод преподавателя и студента&#10;Загрузка файлов&#10;Внешние интеграции отсутствуют" vertex="1">
+          <mxGeometry height="58.10000000000005" width="268.4" x="18" y="50.839999999999975" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-7" parent="1" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="160" width="350" x="980" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-14" parent="mind-map-7" style="rounded=1;arcSize=8;fillColor=#fbfcfa;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="160" width="350" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-34" parent="mind-map-7" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=16.0;fontColor=#264437;fontStyle=1;resizable=1;" value="Ограничения и риски" vertex="1">
+          <mxGeometry height="21.6" width="196.48" x="18" y="14.960000000000036" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-35" parent="mind-map-7" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Права и принадлежность группе&#10;Срок сдачи, файл до 10 МБ&#10;Одна работа на студента и задание" vertex="1">
+          <mxGeometry height="58.10000000000005" width="294.44" x="18" y="50.84000000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-15" edge="1" parent="1" source="mind-map-1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=none;endFill=1;startArrow=none;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;" target="mind-map-2" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="410" />
+              <mxPoint x="440" y="185" />
+            </Array>
+            <mxPoint x="510" y="410" as="sourcePoint" />
+            <mxPoint x="380" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mind-map-16" edge="1" parent="1" source="mind-map-1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=none;endFill=1;startArrow=none;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;" target="mind-map-3" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="410" />
+              <mxPoint x="440" y="410" />
+            </Array>
+            <mxPoint x="510" y="410" as="sourcePoint" />
+            <mxPoint x="380" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mind-map-17" edge="1" parent="1" source="mind-map-1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=none;endFill=1;startArrow=none;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;" target="mind-map-4" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="410" />
+              <mxPoint x="440" y="640" />
+            </Array>
+            <mxPoint x="510" y="410" as="sourcePoint" />
+            <mxPoint x="380" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mind-map-18" edge="1" parent="1" source="mind-map-1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=none;endFill=1;startArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="mind-map-5" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="410" />
+              <mxPoint x="920" y="185" />
+            </Array>
+            <mxPoint x="850" y="410" as="sourcePoint" />
+            <mxPoint x="980" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mind-map-19" edge="1" parent="1" source="mind-map-1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=none;endFill=1;startArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="mind-map-6" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="410" />
+              <mxPoint x="920" y="410" />
+            </Array>
+            <mxPoint x="850" y="410" as="sourcePoint" />
+            <mxPoint x="980" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mind-map-20" edge="1" parent="1" source="mind-map-1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=none;endFill=1;startArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="mind-map-7" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="410" />
+              <mxPoint x="920" y="640" />
+            </Array>
+            <mxPoint x="850" y="410" as="sourcePoint" />
+            <mxPoint x="980" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mind-map-21" parent="1" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=22.0;fontColor=#264437;fontStyle=1;resizable=1;" value="Ментальная карта предметной области" vertex="1">
+          <mxGeometry height="29.700000000000003" width="580.88" x="30" y="14.32" as="geometry" />
+        </mxCell>
+        <mxCell id="mind-map-22" parent="1" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=12.0;fontColor=#73877e;fontStyle=0;resizable=1;" value="Центр: учёт выполнения и проверки учебных заданий" vertex="1">
+          <mxGeometry height="16.200000000000003" width="372.56" x="30" y="48.72" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>

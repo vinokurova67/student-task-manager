@@ -1,0 +1,341 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false" pages="1"><diagram id="bpmn" name="BPMN – сдача и проверка">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1780" pageHeight="1040" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bpmn-1" parent="1" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="870" width="1725" x="25" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-21" parent="bpmn-1" style="rounded=0;fillColor=#fff;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="870" width="1725" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-2" parent="bpmn-1" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="240" width="1725" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-22" parent="bpmn-2" style="rounded=0;fillColor=#fbfdfb;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="240" width="1725" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-3" parent="bpmn-2" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="240" width="45" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-23" parent="bpmn-3" style="rounded=0;fillColor=#edf3ee;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="240" width="45" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-58" parent="bpmn-3" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#42664f;fontStyle=0;resizable=1;rotation=270;" value="Преподаватель" vertex="1">
+          <mxGeometry height="18.900000000000002" width="120.84" x="-37.42" y="106.83999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-14" parent="bpmn-2" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="80" width="190" x="1005" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-34" parent="bpmn-14" style="rounded=1;arcSize=8;fillColor=#fff;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="80" width="190" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-74" parent="bpmn-14" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Проверить&#10;содержание работы" vertex="1">
+          <mxGeometry height="38.50000000000003" width="155.56" x="17.220000000000027" y="21.23999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-15" parent="bpmn-2" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="1275" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-35" parent="bpmn-15" style="rhombus;fillColor=#fff9e8;strokeColor=#8e8959;strokeWidth=1.4;" value=" " vertex="1">
+          <mxGeometry height="40" width="40" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-75" parent="bpmn-15" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=20.0;fontColor=#264437;fontStyle=0;resizable=1;" value="×" vertex="1">
+          <mxGeometry height="27" width="20.4" x="9.799999999999955" y="6.199999999999989" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-16" parent="bpmn-2" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="80" width="210" x="1405" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-36" parent="bpmn-16" style="rounded=1;arcSize=8;fillColor=#fff;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="80" width="210" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-77" parent="bpmn-16" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Указать замечание&#10;по доработке" vertex="1">
+          <mxGeometry height="38.50000000000003" width="155.56" x="27.220000000000027" y="21.239999999999952" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-4" parent="bpmn-1" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="230" width="1725" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-24" parent="bpmn-4" style="rounded=0;fillColor=#fbfdfb;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="230" width="1725" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-5" parent="bpmn-4" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="230" width="45" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-25" parent="bpmn-5" style="rounded=0;fillColor=#edf3ee;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="230" width="45" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-59" parent="bpmn-5" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#42664f;fontStyle=0;resizable=1;rotation=270;" value="Студент" vertex="1">
+          <mxGeometry height="18.900000000000002" width="68.75999999999999" x="-11.379999999999995" y="101.83999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-8" parent="bpmn-4" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="36" width="36" x="75" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-28" parent="bpmn-8" style="ellipse;fillColor=white;strokeColor=#42664f;strokeWidth=1.6;" value=" " vertex="1">
+          <mxGeometry height="36" width="36" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-9" parent="bpmn-4" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="80" width="190" x="155" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-29" parent="bpmn-9" style="rounded=1;arcSize=8;fillColor=#fff;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="80" width="190" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-68" parent="bpmn-9" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Подготовить и&#10;отправить решение" vertex="1">
+          <mxGeometry height="38.50000000000003" width="155.56" x="17.22" y="21.239999999999952" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-12" parent="bpmn-4" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="80" width="190" x="575" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-32" parent="bpmn-12" style="rounded=1;arcSize=8;fillColor=#fff;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="80" width="190" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-72" parent="bpmn-12" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Исправить данные&#10;отправки" vertex="1">
+          <mxGeometry height="38.50000000000003" width="146.88" x="21.559999999999945" y="21.239999999999952" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-19" parent="bpmn-4" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="80" width="220" x="995" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-39" parent="bpmn-19" style="rounded=1;arcSize=8;fillColor=#fff;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="80" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-80" parent="bpmn-19" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Исправить решение&#10;и отправить повторно" vertex="1">
+          <mxGeometry height="38.50000000000003" width="181.6" x="19.200000000000045" y="21.240000000000066" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-6" parent="bpmn-1" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="350" width="1725" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-26" parent="bpmn-6" style="rounded=0;fillColor=#f4f8f5;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="350" width="1725" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-7" parent="bpmn-6" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="350" width="45" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-27" parent="bpmn-7" style="rounded=0;fillColor=#edf3ee;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="350" width="45" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-60" parent="bpmn-7" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#42664f;fontStyle=0;resizable=1;rotation=270;" value="Система" vertex="1">
+          <mxGeometry height="18.900000000000002" width="68.75999999999999" x="-11.379999999999995" y="161.84000000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-10" parent="bpmn-6" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="80" width="200" x="405" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-30" parent="bpmn-10" style="rounded=1;arcSize=8;fillColor=#fff;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="80" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-69" parent="bpmn-10" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Проверить доступ,&#10;срок и решение" vertex="1">
+          <mxGeometry height="38.50000000000003" width="155.56" x="22.220000000000027" y="21.240000000000123" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-11" parent="bpmn-6" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="665" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-31" parent="bpmn-11" style="rhombus;fillColor=#fff9e8;strokeColor=#8e8959;strokeWidth=1.4;" value=" " vertex="1">
+          <mxGeometry height="40" width="40" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-70" parent="bpmn-11" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=20.0;fontColor=#264437;fontStyle=0;resizable=1;" value="×" vertex="1">
+          <mxGeometry height="27" width="20.4" x="9.799999999999955" y="6.2000000000000455" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-13" parent="bpmn-6" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="80" width="190" x="785" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-33" parent="bpmn-13" style="rounded=1;arcSize=8;fillColor=#fff;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="80" width="190" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-73" parent="bpmn-13" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Сохранить работу&#10;submitted" vertex="1">
+          <mxGeometry height="38.50000000000003" width="146.88" x="21.559999999999945" y="21.240000000000123" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-17" parent="bpmn-6" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="80" width="210" x="1405" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-37" parent="bpmn-17" style="rounded=1;arcSize=8;fillColor=#fff;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="80" width="210" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-78" parent="bpmn-17" style="text;html=0;whiteSpace=wrap;overflow=visible;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontStyle=0;resizable=1;" value="Сохранить проверку&#10;и состояние accepted" vertex="1">
+          <mxGeometry height="38.50000000000003" width="181.6" x="14.200000000000045" y="21.240000000000123" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-18" parent="bpmn-6" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="80" width="240" x="1075" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-38" parent="bpmn-18" style="rounded=1;arcSize=8;fillColor=#fff;strokeColor=#688775;strokeWidth=1.3;" value=" " vertex="1">
+          <mxGeometry height="80" width="240" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-79" parent="bpmn-18" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Сохранить комментарий&#10;и состояние returned" vertex="1">
+          <mxGeometry height="38.50000000000003" width="190.28" x="24.8599999999999" y="21.240000000000123" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-20" parent="bpmn-6" style="group;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="36" width="36" x="1665" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-40" parent="bpmn-20" style="ellipse;fillColor=white;strokeColor=#42664f;strokeWidth=4;" value=" " vertex="1">
+          <mxGeometry height="36" width="36" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-71" parent="bpmn-6" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=12.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Данные&#10;допустимы?" vertex="1">
+          <mxGeometry height="32.99999999999996" width="82.4" x="643.8" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-51" edge="1" parent="1" source="bpmn-16" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;" target="bpmn-18" value=" ">
+          <mxGeometry relative="1" x="0.059" as="geometry">
+            <Array as="points">
+              <mxPoint x="1535" y="430" />
+              <mxPoint x="1370" y="430" />
+              <mxPoint x="1370" y="880" />
+            </Array>
+            <mxPoint x="1535" y="365" as="sourcePoint" />
+            <mxPoint x="1340" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-41" edge="1" parent="1" source="bpmn-8" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.6;entryPerimeter=0;" target="bpmn-9" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="136" y="508" as="sourcePoint" />
+            <mxPoint x="180" y="508" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-42" edge="1" parent="1" source="bpmn-9" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="bpmn-10" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="395" y="500" />
+              <mxPoint x="395" y="710" />
+            </Array>
+            <mxPoint x="370" y="500" as="sourcePoint" />
+            <mxPoint x="430" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-61" connectable="0" parent="bpmn-42" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=1;whiteSpace=wrap;overflow=visible;fillColor=#ffffff;strokeColor=none;spacing=2;fontFamily=Arial;fontSize=12.0;fontColor=#264437;" value="Решение" vertex="1">
+          <mxGeometry height="19" relative="1" width="58.2" x="0.7537037037037038" as="geometry">
+            <mxPoint x="-29" y="-66" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-43" edge="1" parent="1" source="bpmn-10" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="bpmn-11" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="630" y="710" as="sourcePoint" />
+            <mxPoint x="690" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-44" edge="1" parent="1" source="bpmn-11" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="bpmn-13" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="730" y="710" as="sourcePoint" />
+            <mxPoint x="810" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-62" connectable="0" parent="bpmn-44" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=1;whiteSpace=wrap;overflow=visible;fillColor=#ffffff;strokeColor=none;spacing=2;fontFamily=Arial;fontSize=12.0;fontColor=#264437;" value="Да" vertex="1">
+          <mxGeometry height="19" relative="1" width="38" as="geometry">
+            <mxPoint x="-24" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-45" edge="1" parent="1" source="bpmn-11" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5789473684210527;entryY=1.0;entryPerimeter=0;" target="bpmn-12" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="690" as="sourcePoint" />
+            <mxPoint x="710" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-63" connectable="0" parent="bpmn-45" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=1;whiteSpace=wrap;overflow=visible;fillColor=#ffffff;strokeColor=none;spacing=2;fontFamily=Arial;fontSize=12.0;fontColor=#264437;" value="Нет" vertex="1">
+          <mxGeometry height="19" relative="1" width="38" as="geometry">
+            <mxPoint x="-18" y="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-46" edge="1" parent="1" source="bpmn-12" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" target="bpmn-10" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="520" />
+            </Array>
+            <mxPoint x="600" y="520" as="sourcePoint" />
+            <mxPoint x="530" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-66" connectable="0" parent="bpmn-46" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=1;whiteSpace=wrap;overflow=visible;fillColor=#ffffff;strokeColor=none;spacing=2;fontFamily=Arial;fontSize=12.0;fontColor=#264437;" value="Повторная сдача" vertex="1">
+          <mxGeometry height="19" relative="1" width="111.00000000000001" x="-0.4590909090909091" as="geometry">
+            <mxPoint x="-65" y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-47" edge="1" parent="1" source="bpmn-13" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="bpmn-14" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="905" y="250" />
+            </Array>
+            <mxPoint x="905" y="670" as="sourcePoint" />
+            <mxPoint x="1030" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-48" edge="1" parent="1" source="bpmn-14" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="bpmn-15" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1220" y="250" as="sourcePoint" />
+            <mxPoint x="1300" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-49" edge="1" parent="1" source="bpmn-15" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=0.5;exitY=1;entryX=0.0;entryY=0.5;entryPerimeter=0;exitDx=0;exitDy=0;" target="bpmn-17" value=" ">
+          <mxGeometry relative="1" x="0.0422" as="geometry">
+            <Array as="points">
+              <mxPoint x="1320" y="710" />
+              <mxPoint x="1365" y="710" />
+            </Array>
+            <mxPoint x="1340" y="250" as="sourcePoint" />
+            <mxPoint x="1430" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-64" connectable="0" parent="bpmn-49" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=1;whiteSpace=wrap;overflow=visible;fillColor=#ffffff;strokeColor=none;spacing=2;fontFamily=Arial;fontSize=12.0;fontColor=#264437;" value="Да" vertex="1">
+          <mxGeometry height="19" relative="1" width="38" x="-0.7066" as="geometry">
+            <mxPoint x="-19" y="-61" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-50" edge="1" parent="1" source="bpmn-15" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=1;exitY=0.5;entryX=0.0;entryY=0.5;entryPerimeter=0;exitDx=0;exitDy=0;" target="bpmn-16" value=" ">
+          <mxGeometry relative="1" x="0.0061" as="geometry">
+            <Array as="points">
+              <mxPoint x="1410" y="250" />
+              <mxPoint x="1410" y="325" />
+            </Array>
+            <mxPoint x="1320" y="270" as="sourcePoint" />
+            <mxPoint x="1430" y="325" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-65" connectable="0" parent="bpmn-50" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=1;whiteSpace=wrap;overflow=visible;fillColor=#ffffff;strokeColor=none;spacing=2;fontFamily=Arial;fontSize=12.0;fontColor=#264437;" value="Нет" vertex="1">
+          <mxGeometry height="19" relative="1" width="38" x="0.5394" as="geometry">
+            <mxPoint x="-51" y="-67" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-52" edge="1" parent="1" source="bpmn-18" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=0.18181818181818182;entryY=1.0;entryPerimeter=0;" target="bpmn-19" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="880" />
+            </Array>
+            <mxPoint x="1100" y="880" as="sourcePoint" />
+            <mxPoint x="1060" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-53" edge="1" parent="1" source="bpmn-19" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=0.2;entryY=0.0;entryPerimeter=0;" target="bpmn-10" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="530" />
+              <mxPoint x="860" y="605" />
+              <mxPoint x="470" y="605" />
+            </Array>
+            <mxPoint x="1020" y="530" as="sourcePoint" />
+            <mxPoint x="470" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-54" edge="1" parent="1" source="bpmn-17" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526b62;strokeWidth=1.4;endArrow=block;endFill=1;startArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" target="bpmn-20" value=" ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1640" y="710" as="sourcePoint" />
+            <mxPoint x="1690" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bpmn-55" parent="1" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=22.0;fontColor=#264437;fontStyle=1;resizable=1;" value="BPMN-01. Сдача и проверка учебной работы" vertex="1">
+          <mxGeometry height="29.700000000000003" width="553.6" x="30" y="14.32" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-56" parent="1" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=12.0;fontColor=#73877e;fontStyle=0;resizable=1;" value="BPMN: сплошная стрелка = sequence flow; ромб с × = исключающий шлюз; круг = событие" vertex="1">
+          <mxGeometry height="16.200000000000003" width="655.28" x="30" y="48.72" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-57" parent="1" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=13.0;fontColor=#264437;fontStyle=1;resizable=1;" value="Процесс: сдача и проверка работы" vertex="1">
+          <mxGeometry height="17.55" width="265.92" x="48" y="117.78" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-67" parent="1" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=12.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Задание&#10;опубликовано" vertex="1">
+          <mxGeometry height="32.99999999999996" width="97.28" x="69.36" y="537.72" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-76" parent="1" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=12.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Работа&#10;принята?" vertex="1">
+          <mxGeometry height="33.000000000000014" width="67.52" x="1286.24" y="183.72" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-81" parent="1" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=center;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=12.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Работа&#10;принята" vertex="1">
+          <mxGeometry height="32.99999999999996" width="60.08" x="1677.96" y="739.72" as="geometry" />
+        </mxCell>
+        <mxCell id="bpmn-82" parent="1" style="text;html=0;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=12.0;fontColor=#264437;fontStyle=0;resizable=1;" value="Предусловие: пользователь вошёл, преподаватель опубликовал задание. Подготовка и содержательная проверка выполняются человеком, хранение и проверки доступа системой" vertex="1">
+          <mxGeometry height="16.200000000000003" width="1228.16" x="30" y="1003.72" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>
