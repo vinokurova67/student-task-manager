@@ -26,7 +26,7 @@ export default function Login({ onLogin }) {
   return (
     <div className="login-page">
       <div className="login-story">
-        <a className="brand" href="/">
+        <a className="brand" href={import.meta.env.BASE_URL}>
           <span className="brand-icon">
             <Icon name="check" size={27} />
           </span>

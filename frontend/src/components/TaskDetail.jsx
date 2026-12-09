@@ -158,7 +158,7 @@ export default function TaskDetail({ task, user, onClose, onSaved, onEdit, onRev
                 </label>
                 {sub?.download_url && !removeFile && (
                   <div className="attached">
-                    <a href={sub.download_url}>
+                    <a href={sub.download_url} download={sub.original_filename}>
                       <Icon name="paper" size={17} />
                       {sub.original_filename}
                     </a>
@@ -198,7 +198,11 @@ export default function TaskDetail({ task, user, onClose, onSaved, onEdit, onRev
                   <>
                     <p className="pre-wrap">{sub.text}</p>
                     {sub.download_url && (
-                      <a className="file-link" href={sub.download_url}>
+                      <a
+                        className="file-link"
+                        href={sub.download_url}
+                        download={sub.original_filename}
+                      >
                         <Icon name="paper" />
                         {sub.original_filename}
                       </a>

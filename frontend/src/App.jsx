@@ -143,7 +143,7 @@ export default function App() {
       <aside className="sidebar">
         <a
           className="brand"
-          href="/"
+          href={import.meta.env.BASE_URL}
           onClick={(e) => {
             e.preventDefault();
             navigate('overview');
@@ -186,7 +186,7 @@ export default function App() {
         </div>
       </aside>
       <div className="main">
-        {user.is_staff && (
+        {user.is_staff && import.meta.env.VITE_DEMO !== 'true' && (
           <div className="admin-access">
             <a className="admin-link" href="/admin/" target="_blank" rel="noreferrer">
               Администрирование

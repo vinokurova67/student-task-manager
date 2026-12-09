@@ -24,6 +24,10 @@ function errorText(value) {
 }
 
 export async function api(path, options = {}) {
+  if (import.meta.env.VITE_DEMO === 'true') {
+    const { demoApi } = await import('./demo/api.js');
+    return demoApi(path, options);
+  }
   const { body, method = 'GET' } = options;
   const multipart = body instanceof FormData;
   let response;

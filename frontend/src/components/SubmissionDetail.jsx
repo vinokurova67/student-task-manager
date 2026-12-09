@@ -45,7 +45,11 @@ export default function SubmissionDetail({ submission, user, onClose, onSaved })
         </p>
         <p className="pre-wrap description">{submission.text || 'Решение в прикреплённом файле'}</p>
         {submission.download_url && (
-          <a className="file-link" href={submission.download_url}>
+          <a
+            className="file-link"
+            href={submission.download_url}
+            download={submission.original_filename}
+          >
             <Icon name="paper" />
             {submission.original_filename}
           </a>
